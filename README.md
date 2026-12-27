@@ -1,5 +1,11 @@
 ![UrbanEase Analytics project banner](docs/project-banner.svg)
 
+## Project preview
+
+![UrbanEase portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-urbanease.webp)
+
+*Project illustration from my portfolio; not a runtime screenshot.*
+
 # UrbanEase Analytics System
 
 A C++ retail analytics project that groups simulated stores using k-means clustering, compares profitability tiers and forecasts sales using weighted historical averages.
